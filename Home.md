@@ -1,0 +1,1 @@
+This is the HarvestMonster Wiki, which is used to answer common questions, provide resources for debugging, and provide insight into architectural decisions for developers wishing to contribute to the tool.
