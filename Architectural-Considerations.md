@@ -1,3 +1,3 @@
-# Why Electron and not another platform, such as Tauri?
+### Why Electron and not another platform, such as Tauri?
 
 The original prototype of HarvestMonster was built on Tauri, due to it being significantly better at memory management and that its bundles were smaller by an order of magnitude. Unfortunately, Tauri does not have the sophisticated IPC layer that Electron offers nor does it have a robust API. These reasons among a few others, including that Electron has more community support, led to the migration to Electron.
