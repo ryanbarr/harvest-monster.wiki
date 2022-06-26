@@ -2,9 +2,9 @@
 
 HarvestMonster stores is logs in standard log directories on your computer. Start by sending your `renderer.log` as it will provide the most context:
 
-* On Windows: `%USERPROFILE%\AppData\Roaming\harvest-monster\logs\renderer.log`
-* On Mac: `~/Library/Logs/harvest-monster/renderer.log`
-* On Linux: `~/.config/harvest-monster/logs/renderer.log`
+* On **Windows**: `%USERPROFILE%\AppData\Roaming\harvest-monster\logs\renderer.log`
+* On **Mac**: `~/Library/Logs/harvest-monster/renderer.log`
+* On **Linux**: `~/.config/harvest-monster/logs/renderer.log`
 
 ## ❗ My app is not launching, or is launching with a blank window.
 
