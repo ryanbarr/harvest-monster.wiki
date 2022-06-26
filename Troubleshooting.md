@@ -1,7 +1,3 @@
-# Troubleshooting
-
-Below you'll find common problems and ways to troubleshoot them.
-
 ## ❗ I'm running into an unknown issue and/or want to access the logs.
 
 HarvestMonster stores is logs in standard log directories on your computer. Start by sending your `renderer.log` as it will provide the most context:
