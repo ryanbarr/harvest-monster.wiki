@@ -3,7 +3,7 @@
 HarvestMonster uses your operating system's native screen grab functionality to operate.
 1. Take a screenshot of the Harvest crafts in your Horticrafting station. We recommend taking a screenshot of only the craft text, up to five crafts at a time.
     * On Windows, use `Windows + Shift + S` to take a screen grab.
-    * On Mac, use `⌘ + Shift + 4` to take a screen grab.
+    * On Mac, use `⌘ + Shift + 4` to take a screen grab. Then, click the image that appears in the bottom right of your screen to open it in preview. Use `⌘ + C` to copy the image to your clipboard.
     * On Linux, depending on your clipboard package, take a screen grab that results in an image, bitmap, or binary data on your clipboard.
 2. Open HarvestMonster and paste your clipboard contents anywhere!
     * On Windows, use `CTRL + V` to paste.
