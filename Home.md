@@ -18,6 +18,6 @@ HarvestMonster uses your operating system's native screen grab functionality to 
 ## ❓ Is there a good example of how I should take my screenshots?
 
 Yes! We recommend reducing noise from your screenshots: don't include anything that isn't text or blank space between text. Here are a couple of examples:
-![image](https://user-images.githubusercontent.com/427133/175798433-722ee12e-d173-4e5b-97bf-414123da1ace.png)
+
 ![image](https://user-images.githubusercontent.com/427133/175798436-80e773ce-f539-46a1-9093-bc3a90f13745.png)
 ![image](https://user-images.githubusercontent.com/427133/175798441-011be00d-01f6-4933-88b4-726f01f14329.png)
